@@ -1,0 +1,30 @@
+{
+  "name": "lerntools-desktop",
+  "version": "1.0.0",
+  "description": "Lerntools Swiss Precision Study Suite",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win"
+  },
+  "build": {
+    "appId": "ch.gbsl.lerntools",
+    "productName": "Lerntools",
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}
